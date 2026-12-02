@@ -37,16 +37,16 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/INDEX1080/INDEX1080/readme-stats/github_dark/0-profile-details.svg" />
-    <img alt="Profile Details" src="https://raw.githubusercontent.com/INDEX1080/INDEX1080/readme-stats/github/0-profile-details.svg" />
+    <img width="98%" alt="Profile Details" src="https://raw.githubusercontent.com/INDEX1080/INDEX1080/readme-stats/github/0-profile-details.svg" />
   </picture>
   <br/>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/INDEX1080/INDEX1080/readme-stats/github_dark/3-stats.svg" />
-    <img alt="GitHub Stats" src="https://raw.githubusercontent.com/INDEX1080/INDEX1080/readme-stats/github/3-stats.svg" />
+    <img width="48%" alt="GitHub Stats" src="https://raw.githubusercontent.com/INDEX1080/INDEX1080/readme-stats/github/3-stats.svg" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/INDEX1080/INDEX1080/readme-stats/github_dark/1-repos-per-language.svg" />
-    <img alt="Top Languages" src="https://raw.githubusercontent.com/INDEX1080/INDEX1080/readme-stats/github/1-repos-per-language.svg" />
+    <img width="48%" alt="Top Languages" src="https://raw.githubusercontent.com/INDEX1080/INDEX1080/readme-stats/github/1-repos-per-language.svg" />
   </picture>
   <br/>
   <picture>
