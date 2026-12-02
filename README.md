@@ -9,6 +9,7 @@
 </p>
 
 <p>
+  <a href="https://x.com/Mochara018"><img height="18" src="https://img.shields.io/badge/X-8FB8DE?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://space.bilibili.com/1311915568"><img height="18" src="https://img.shields.io/badge/Bilibili-8FB8DE?style=flat-square&logo=bilibili&logoColor=white" alt="Bilibili" /></a>
   <a href="https://t.me/mochara0v0"><img height="18" src="https://img.shields.io/badge/Telegram-8FB8DE?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <a href="https://discord.com/users/761417968885170186"><img height="18" src="https://img.shields.io/badge/Discord-8FB8DE?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
