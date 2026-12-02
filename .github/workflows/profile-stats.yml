@@ -1,0 +1,62 @@
+name: Render Profile Stats
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-profile-stats
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate dark cards
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          TIME_ZONE: Asia/Shanghai
+          AUTO_PUSH: false
+          THEME: github_dark
+          NAME: "慕筱藜MoChara"
+
+      - name: Collect dark cards
+        run: |
+          mkdir -p dist
+          cp -r profile-summary-card-output/github_dark dist/github_dark
+
+      - name: Generate light cards
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          TIME_ZONE: Asia/Shanghai
+          AUTO_PUSH: false
+          THEME: github
+          NAME: "慕筱藜MoChara"
+
+      - name: Collect light cards
+        run: |
+          cp -r profile-summary-card-output/github dist/github
+
+      - name: Publish to readme-stats branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: readme-stats
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
